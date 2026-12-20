@@ -1,6 +1,9 @@
 pluginManagement {
     repositories {
         google()
+        maven { url 'https://aliyun.com' }
+        maven { url 'https://aliyun.com' }
+        maven { url 'https://aliyun.com' }
         mavenCentral()
         gradlePluginPortal()
     }
@@ -9,6 +12,8 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
+        maven { url 'https://aliyun.com' }
+        maven { url 'https://aliyun.com' }
         mavenCentral()
     }
 }
