@@ -1,29 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://android.com">
-    <application android:label="Hitman Launcher">
-    </application>
-</manifest>
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://android.com">
-
-    <queries>
-        <package android:name="com.winlator" />
-        <package android:name="com.winlator.frost" />
-        <package android:name="com.winlator.glibc" />
-    </queries>
 
     <application
         android:allowBackup="true"
-        android:label="Hitman: Contracts"
-        android:theme="@style/Theme.AppCompat.NoActionBar">
+        android:label="Hitman Launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
         <activity
             android:name=".MainActivity"
-            android:exported="true"
-            android:screenOrientation="landscape">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
     </application>
+
 </manifest>
+
